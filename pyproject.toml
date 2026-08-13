@@ -1,0 +1,52 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "fast-mdurl-rs"
+version = "0.1.0"
+description = "Opt-in Rust-backed API replacement for mdurl"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "fast-mdurl-rs contributors" }]
+keywords = ["mdurl", "url", "markdown", "pyo3", "rust", "performance"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Rust",
+  "Typing :: Typed",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.urls]
+Homepage = "https://github.com/lowmiaq-gmail/fast-mdurl-rs"
+Repository = "https://github.com/lowmiaq-gmail/fast-mdurl-rs"
+Issues = "https://github.com/lowmiaq-gmail/fast-mdurl-rs/issues"
+Changelog = "https://github.com/lowmiaq-gmail/fast-mdurl-rs/blob/main/CHANGELOG.md"
+
+[tool.maturin]
+bindings = "pyo3"
+module-name = "mdurl._native"
+python-source = "python"
+features = ["pyo3/extension-module"]
+exclude = [
+  ".venv/**",
+  "**/__pycache__/**",
+  "**/*.pyc",
+  "benchmark.json",
+  "consumer-benchmark.json",
+  "dist/**",
+  "target/**",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
