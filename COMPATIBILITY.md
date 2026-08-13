@@ -2,7 +2,7 @@
 
 ## Verdict
 
-Build Lane: `READY_TO_RELEASE` locally. Release Lane: `NOT_RUN`.
+Build Lane: `PASS`. Release Lane: `PASS`. Overall verdict: `DONE`.
 
 ## Frozen behavior
 
@@ -39,4 +39,7 @@ Build Lane: `READY_TO_RELEASE` locally. Release Lane: `NOT_RUN`.
 - value verdict: URL micro-operations and link-dense consumers benefit, while typical/control Markdown has no demonstrated consistent gain; this is not a general Markdown accelerator.
 - adoption verdict: usable as a documented, reversible opt-in API replacement; not resolver-transparent. Upstream optional-backend integration is preferred for broad adoption and remains unproven/unsubmitted.
 
-These are macOS arm64 local artifacts. Linux/Windows packaged-wheel CI, repository/tag, PyPI, public reinstall, metadata page and GitHub Release remain Release Lane criteria and are not claimed.
+The local evidence above is macOS arm64. Release run `31667306120` additionally
+passed the exact packaged artifact, differential and public-index install gates
+on Linux x86_64/aarch64, macOS arm64/x86_64, and Windows x86_64. The immutable
+PyPI set and GitHub Release assets have identical SHA256 digests.

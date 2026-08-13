@@ -9,6 +9,11 @@ The frozen contract, reuse decision and evidence are in `UPSTREAM-CONTRACT.md`,
 claims remain acceptance-gated: a source checkout or successful build alone is
 not evidence of a public PyPI release.
 
+Release `0.1.0` passed the five-platform wheel matrix, immutable artifact audit,
+public PyPI reinstall gates, and formal GitHub Release-last gate. Install it with
+`python -m pip install fast-mdurl-rs==0.1.0` inside the controlled opt-in flow
+below; the distribution-identity limitation still applies.
+
 Latest exact-wheel evidence on macOS arm64: the complete upstream and candidate
 suites pass, a deterministic 10,000-case oracle differential has zero
 mismatches, and encode/decode/parse each outperform the frozen Python oracle.

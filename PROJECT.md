@@ -13,7 +13,7 @@ Provide an opt-in Rust-backed replacement for the frozen `mdurl==0.1.2` Python A
 
 - No new URL protocol, browser, network client, server, dashboard or parallel Orchestrator.
 - No public compatibility claim for versions other than the frozen upstream version.
-- No remote repository, upload, tag or release without the user-controlled Release Lane.
+- No remote repository, upload, tag or release without the user-controlled Release Lane; authorization was granted and the completed release remains evidence-bound.
 
 ## Success Criteria
 
@@ -21,7 +21,7 @@ Provide an opt-in Rust-backed replacement for the frozen `mdurl==0.1.2` Python A
 
 ## Ownership
 
-The user owns remote repository creation, merge and release authorization. Agents may perform local Build Lane work and must keep remote release operations gated.
+The user owns remote repository creation, merge and release authorization. The 0.1.0 Release Lane was explicitly authorized and completed; future releases remain gated.
 
 ## Source of Truth
 
